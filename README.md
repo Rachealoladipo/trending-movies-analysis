@@ -25,7 +25,7 @@ The project examines:
 - Language distribution across the dataset.
 
 ## Dashboard Preview
-Screenshots of the Power BI dashboard will be added here.
+![Trending Movies Power BI Dashboard](trending-movies-dashboard.png)
 
 ## Dataset Attribution
 Dataset: The Movie Database (TMDB).
